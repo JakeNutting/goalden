@@ -4,7 +4,6 @@ import Image from "next/image";
 export default function Home() {
   return (
     <main>
-      
       <div className="bg-gray-100 flex justify-between items-center px-24 py-8 gap-2 ">
         <div>
           <h3 className="text-3xl font-extrabold mt-6">Goal <span className="text-cyan-500">Den</span></h3>
